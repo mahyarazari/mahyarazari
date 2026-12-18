@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mahyarazri/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Based%20in-Tehran-6b4423?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Dream-Cabin%20%2B%20Wi--Fi-2f3d33?style=for-the-badge"/>
 </p>
@@ -53,6 +54,6 @@ Working with a small team on **causal models for extreme risk in financial netwo
 </p>
 
 ### 📫 Contact
-Open an issue or say hi through my repos — LinkedIn link coming soon.
+Best way to reach me: **[LinkedIn](https://www.linkedin.com/in/mahyarazri/)**.
 
 <p align="center"><i>🌲 Fewer notifications, more trees. 🌲</i></p>

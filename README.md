@@ -48,8 +48,8 @@ Working with a small team on **causal models for extreme risk in financial netwo
 
 ### 📊 GitHub stats
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=maahyar&show_icons=true&theme=gruvbox&hide_border=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maahyar&layout=compact&theme=gruvbox&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mahyarazari&show_icons=true&theme=gruvbox&hide_border=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahyarazari&layout=compact&theme=gruvbox&hide_border=true"/>
 </p>
 
 ### 📫 Contact

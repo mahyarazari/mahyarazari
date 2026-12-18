@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cabin-banner.svg" alt="A woodsman coding on a laptop in a log cabin at sunset" width="100%"/>
+  <img src="assets/cabin-banner.svg" alt="A cowboy coding with Claude Code in a log cabin at sunset" width="100%"/>
 </p>
 
 <p align="center">
